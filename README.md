@@ -25,3 +25,7 @@ t.close(net)
 The cipher suites, key exchange and certificate types are those of tls13: X25519MLKEM768 or
 X25519, Ed25519 or ECDSA P-256 server certificates, and one anchor per connection (no chain
 building).
+
+## License
+
+clever-https is licensed under the [Apache License 2.0 with LLVM Exceptions](LICENSE) (`Apache-2.0 WITH LLVM-exception`), like the rest of CleverLang. It covers every version of this repository, including commits made before the license file was added. See [NOTICE](NOTICE).
