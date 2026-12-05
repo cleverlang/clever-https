@@ -246,7 +246,7 @@ fun Tls.recv(&mut this, net: &mut Net, buf: &mut Bytes, timeoutMs: U64): U64 {
     }
   }
   val bad = why.utf8.len > 0u64
-  this = this.copy(st = st, wk = wk, ks = ks, out = out, inb = inb, inPos = pos, inLen = len, err = why)
+  this = Tls(this.h, st, wk, ks, inb, pos, len, out, why, this.badCa, this.plain)
   if (bad) { tlsFail } else { res }
 }
 
