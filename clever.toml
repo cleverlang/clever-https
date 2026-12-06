@@ -2,4 +2,4 @@
 name = "https"
 
 [deps]
-tls13 = { hash = "sha256:98d20778b8b8db18d59a25b5c236932b9811279fb1de36f4387aad7e7f58c952", caps = [] }  # tls13@0.1.0 https://pkg.cleverlang.org/tarballs/tls13/tls13-0.1.0.tar.gz
+tls13 = { hash = "sha256:d4d142ecee992d6f601f1e1894e2620f171736d3d62b1a1756bfb5edcd329721", caps = [] }  # tls13@0.1.0 https://pkg.cleverlang.org/tarballs/tls13/tls13-0.1.0.tar.gz
