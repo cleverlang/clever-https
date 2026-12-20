@@ -1,3 +1,6 @@
+> **Moved:** This repository has moved to [`cleverlang/clever-libs/net/https`](https://github.com/cleverlang/clever-libs/tree/main/net/https) with full git history preserved.
+> Development, issues, and multi-platform FFI packages now live there.
+
 # https: TLS 1.3 connections for CleverLang
 
 Client connections over [tls13](https://pkg.cleverlang.org/pkg/tls13), and plain TCP behind the
